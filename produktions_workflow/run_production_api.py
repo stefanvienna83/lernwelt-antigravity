@@ -71,7 +71,7 @@ SKILL_PATHS = {
 
 DEFAULT_MODELS = {
     "skill2": "gemini-flash-latest",
-    "skill3": "gemini-pro-latest",
+    "skill3": "gemini-2.5-pro",
     "fachwort_pruefer": "gemini-pro-latest",
     "skill4": "gemini-pro-latest",
     "skill5": "gemini-pro-latest",
