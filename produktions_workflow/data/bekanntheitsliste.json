@@ -1,0 +1,3325 @@
+{
+  "meta": {
+    "generated_at": "2026-12-06T19:18:31",
+    "sources": [
+      "Bekanntheitsliste_Entwurf.xlsx",
+      "Lernwelt_Datenbank.xlsx"
+    ],
+    "total_entries": 368,
+    "excel_date_fixes": 47
+  },
+  "entries": {
+    "abgase": {
+      "wort": "Abgase",
+      "stufe": "4-5",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "Natur",
+      "anmerkung": "Nachtrag Zusatz-Piloten 28.10.2026",
+      "quelle": "Bekanntheitsliste_Entwurf"
+    },
+    "abschiedsgast": {
+      "wort": "Abschiedsgast",
+      "stufe": "vermeiden",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "",
+      "anmerkung": "",
+      "quelle": "Wortentscheidungen"
+    },
+    "abwasser": {
+      "wort": "Abwasser",
+      "stufe": "6-7",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "",
+      "anmerkung": "",
+      "quelle": "Wortentscheidungen"
+    },
+    "abwehrsystem": {
+      "wort": "Abwehrsystem",
+      "stufe": "8-10",
+      "kurzerklaerung": "der Teil des Körpers, der vor Krankheiten schützt",
+      "ersatz": "schützt vor Krankheiten",
+      "bereich": "Körper",
+      "anmerkung": "",
+      "quelle": "Bekanntheitsliste_Entwurf"
+    },
+    "achse": {
+      "wort": "Achse",
+      "stufe": "immer",
+      "kurzerklaerung": "",
+      "ersatz": "um sich selbst",
+      "bereich": "Erde",
+      "anmerkung": "Alltagswort in Fachbedeutung",
+      "quelle": "Bekanntheitsliste_Entwurf"
+    },
+    "ader": {
+      "wort": "Ader",
+      "stufe": "6-7",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "",
+      "anmerkung": "",
+      "quelle": "Wortentscheidungen"
+    },
+    "adrenalin": {
+      "wort": "Adrenalin",
+      "stufe": "immer",
+      "kurzerklaerung": "",
+      "ersatz": "weglassen",
+      "bereich": "Körper",
+      "anmerkung": "",
+      "quelle": "Bekanntheitsliste_Entwurf"
+    },
+    "afterflosse": {
+      "wort": "Afterflosse",
+      "stufe": "immer",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "",
+      "anmerkung": "",
+      "quelle": "Wortentscheidungen"
+    },
+    "alarmreaktion": {
+      "wort": "Alarmreaktion",
+      "stufe": "8-10",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "",
+      "anmerkung": "",
+      "quelle": "Wortentscheidungen"
+    },
+    "algen": {
+      "wort": "Algen",
+      "stufe": "6-7",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "Natur",
+      "anmerkung": "Nachtrag Zusatz-Piloten 28.10.2026",
+      "quelle": "Bekanntheitsliste_Entwurf"
+    },
+    "ambivalenz": {
+      "wort": "Ambivalenz",
+      "stufe": "vermeiden",
+      "kurzerklaerung": "",
+      "ersatz": "gemischte Gefühle",
+      "bereich": "Gefühle",
+      "anmerkung": "",
+      "quelle": "Bekanntheitsliste_Entwurf"
+    },
+    "amygdala": {
+      "wort": "Amygdala",
+      "stufe": "immer",
+      "kurzerklaerung": "ein Teil des Gehirns, der Gefahr meldet",
+      "ersatz": "Alarmsystem im Gehirn",
+      "bereich": "Körper",
+      "anmerkung": "",
+      "quelle": "Bekanntheitsliste_Entwurf"
+    },
+    "anhänglich": {
+      "wort": "anhänglich",
+      "stufe": "8-10",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "",
+      "anmerkung": "",
+      "quelle": "Wortentscheidungen"
+    },
+    "anpassungsfähig": {
+      "wort": "anpassungsfähig",
+      "stufe": "6-7",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "Natur",
+      "anmerkung": "Nachtrag Zusatz-Piloten 28.10.2026",
+      "quelle": "Bekanntheitsliste_Entwurf"
+    },
+    "anstecken / ansteckungsgefahr": {
+      "wort": "anstecken / Ansteckungsgefahr",
+      "stufe": "6-7",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "",
+      "anmerkung": "",
+      "quelle": "Wortentscheidungen"
+    },
+    "antarktis": {
+      "wort": "antarktis",
+      "stufe": "6-7",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "",
+      "anmerkung": "",
+      "quelle": "Wortentscheidungen"
+    },
+    "anziehung": {
+      "wort": "Anziehung",
+      "stufe": "6-7",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "",
+      "anmerkung": "",
+      "quelle": "Wortentscheidungen"
+    },
+    "anziehungskraft": {
+      "wort": "Anziehungskraft",
+      "stufe": "6-7",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "",
+      "anmerkung": "",
+      "quelle": "Wortentscheidungen"
+    },
+    "arten (tierarten / pflanzenarten)": {
+      "wort": "Arten (Tierarten / Pflanzenarten)",
+      "stufe": "4-5",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "Natur",
+      "anmerkung": "Nachtrag Zusatz-Piloten 28.10.2026",
+      "quelle": "Bekanntheitsliste_Entwurf"
+    },
+    "asteroiden / kometen": {
+      "wort": "Asteroiden / Kometen",
+      "stufe": "8-10",
+      "kurzerklaerung": "Brocken aus Stein oder Eis im Weltall",
+      "ersatz": "Brocken",
+      "bereich": "Erde",
+      "anmerkung": "",
+      "quelle": "Bekanntheitsliste_Entwurf"
+    },
+    "atmosphäre": {
+      "wort": "Atmosphäre",
+      "stufe": "8-10",
+      "kurzerklaerung": "die Lufthülle um die Erde",
+      "ersatz": "Lufthülle",
+      "bereich": "Erde",
+      "anmerkung": "",
+      "quelle": "Bekanntheitsliste_Entwurf"
+    },
+    "atom": {
+      "wort": "Atom",
+      "stufe": "8-10",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "",
+      "anmerkung": "",
+      "quelle": "Bekanntheitsliste_Entwurf + Wortentscheidungen"
+    },
+    "atomkerne": {
+      "wort": "Atomkerne",
+      "stufe": "immer",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "",
+      "anmerkung": "",
+      "quelle": "Wortentscheidungen"
+    },
+    "auen": {
+      "wort": "Auen",
+      "stufe": "immer",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "",
+      "anmerkung": "",
+      "quelle": "Wortentscheidungen"
+    },
+    "aufbereiten": {
+      "wort": "aufbereiten",
+      "stufe": "8-10",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "",
+      "anmerkung": "",
+      "quelle": "Wortentscheidungen"
+    },
+    "aufladung": {
+      "wort": "Aufladung",
+      "stufe": "immer",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "",
+      "anmerkung": "",
+      "quelle": "Wortentscheidungen"
+    },
+    "aufschieben": {
+      "wort": "aufschieben",
+      "stufe": "6-7",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "",
+      "anmerkung": "",
+      "quelle": "Wortentscheidungen"
+    },
+    "aufzucht": {
+      "wort": "Aufzucht",
+      "stufe": "8-10",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "",
+      "anmerkung": "",
+      "quelle": "Wortentscheidungen"
+    },
+    "ausbrüten": {
+      "wort": "Ausbrüten",
+      "stufe": "4-5",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "",
+      "anmerkung": "",
+      "quelle": "Wortentscheidungen"
+    },
+    "ausgestorben": {
+      "wort": "ausgestorben",
+      "stufe": "6-7",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "",
+      "anmerkung": "",
+      "quelle": "Wortentscheidungen"
+    },
+    "ausreise": {
+      "wort": "Ausreise",
+      "stufe": "8-10",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "",
+      "anmerkung": "",
+      "quelle": "Wortentscheidungen"
+    },
+    "ausstülpung": {
+      "wort": "Ausstülpung",
+      "stufe": "immer",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "",
+      "anmerkung": "",
+      "quelle": "Wortentscheidungen"
+    },
+    "ausstülpungen": {
+      "wort": "Ausstülpungen",
+      "stufe": "immer",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "",
+      "anmerkung": "",
+      "quelle": "Wortentscheidungen"
+    },
+    "bagger": {
+      "wort": "Bagger",
+      "stufe": "2-3",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "",
+      "anmerkung": "",
+      "quelle": "Wortentscheidungen"
+    },
+    "bahnregion": {
+      "wort": "Bahnregion",
+      "stufe": "vermeiden",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "",
+      "anmerkung": "",
+      "quelle": "Wortentscheidungen"
+    },
+    "bakterien": {
+      "wort": "Bakterien",
+      "stufe": "8-10",
+      "kurzerklaerung": "winzige Lebewesen, manche machen krank",
+      "ersatz": "winzige Krankmacher",
+      "bereich": "Körper",
+      "anmerkung": "",
+      "quelle": "Bekanntheitsliste_Entwurf"
+    },
+    "ballaststoffe": {
+      "wort": "Ballaststoffe",
+      "stufe": "8-10",
+      "kurzerklaerung": "",
+      "ersatz": "weglassen",
+      "bereich": "Körper",
+      "anmerkung": "",
+      "quelle": "Bekanntheitsliste_Entwurf"
+    },
+    "bauchflossen": {
+      "wort": "Bauchflossen",
+      "stufe": "immer",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "",
+      "anmerkung": "",
+      "quelle": "Wortentscheidungen"
+    },
+    "baustoffe": {
+      "wort": "Baustoffe",
+      "stufe": "immer",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "",
+      "anmerkung": "",
+      "quelle": "Wortentscheidungen"
+    },
+    "beantragt": {
+      "wort": "beantragt",
+      "stufe": "8-10",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "",
+      "anmerkung": "",
+      "quelle": "Wortentscheidungen"
+    },
+    "bedürfnisse": {
+      "wort": "Bedürfnisse",
+      "stufe": "8-10",
+      "kurzerklaerung": "das, was man braucht",
+      "ersatz": "das, was man braucht",
+      "bereich": "Gefühle",
+      "anmerkung": "Skill-Maßstab: abstrakt",
+      "quelle": "Bekanntheitsliste_Entwurf"
+    },
+    "belag": {
+      "wort": "Belag",
+      "stufe": "6-7",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "",
+      "anmerkung": "",
+      "quelle": "Wortentscheidungen"
+    },
+    "bestäubung": {
+      "wort": "Bestäubung",
+      "stufe": "8-10",
+      "kurzerklaerung": "Blütenstaub kommt zur nächsten Blüte",
+      "ersatz": "Blütenstaub weitertragen",
+      "bereich": "Pflanzen",
+      "anmerkung": "",
+      "quelle": "Bekanntheitsliste_Entwurf"
+    },
+    "bienenstock": {
+      "wort": "Bienenstock",
+      "stufe": "4-5",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "",
+      "anmerkung": "",
+      "quelle": "Wortentscheidungen"
+    },
+    "bildmosaik": {
+      "wort": "Bildmosaik",
+      "stufe": "immer",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "",
+      "anmerkung": "",
+      "quelle": "Wortentscheidungen"
+    },
+    "bindung": {
+      "wort": "Bindung",
+      "stufe": "immer",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "",
+      "anmerkung": "",
+      "quelle": "Wortentscheidungen"
+    },
+    "biologie": {
+      "wort": "Biologie",
+      "stufe": "8-10",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "",
+      "anmerkung": "",
+      "quelle": "Wortentscheidungen"
+    },
+    "biotop": {
+      "wort": "Biotop",
+      "stufe": "immer",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "",
+      "anmerkung": "",
+      "quelle": "Wortentscheidungen"
+    },
+    "blase": {
+      "wort": "Blase",
+      "stufe": "6-7",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "",
+      "anmerkung": "",
+      "quelle": "Wortentscheidungen"
+    },
+    "blattöffnungen": {
+      "wort": "Blattöffnungen",
+      "stufe": "8-10",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "",
+      "anmerkung": "",
+      "quelle": "Wortentscheidungen"
+    },
+    "blutgefäße": {
+      "wort": "Blutgefäße",
+      "stufe": "immer",
+      "kurzerklaerung": "dünne Röhrchen, in denen Blut fließt",
+      "ersatz": "Röhrchen mit Blut",
+      "bereich": "Körper",
+      "anmerkung": "",
+      "quelle": "Bekanntheitsliste_Entwurf"
+    },
+    "blutkreislauf": {
+      "wort": "Blutkreislauf",
+      "stufe": "6-7",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "",
+      "anmerkung": "",
+      "quelle": "Wortentscheidungen"
+    },
+    "blüte": {
+      "wort": "Blüte",
+      "stufe": "nein",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "",
+      "anmerkung": "",
+      "quelle": "Wortentscheidungen"
+    },
+    "blütenstaub": {
+      "wort": "Blütenstaub",
+      "stufe": "2-3",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "",
+      "anmerkung": "",
+      "quelle": "Wortentscheidungen"
+    },
+    "bodenlebewesen": {
+      "wort": "Bodenlebewesen",
+      "stufe": "6-7",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "",
+      "anmerkung": "",
+      "quelle": "Wortentscheidungen"
+    },
+    "botenstoffe": {
+      "wort": "Botenstoffe",
+      "stufe": "8-10",
+      "kurzerklaerung": "",
+      "ersatz": "Stoffe, die Nachrichten überbringen (nur mit eigener Erklärung)",
+      "bereich": "Körper",
+      "anmerkung": "",
+      "quelle": "Bekanntheitsliste_Entwurf"
+    },
+    "brauch": {
+      "wort": "Brauch",
+      "stufe": "6-7",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "",
+      "anmerkung": "",
+      "quelle": "Wortentscheidungen"
+    },
+    "brennstoff": {
+      "wort": "Brennstoff",
+      "stufe": "4-5",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "Natur",
+      "anmerkung": "Nachtrag Zusatz-Piloten 28.10.2026",
+      "quelle": "Bekanntheitsliste_Entwurf"
+    },
+    "brustflossen": {
+      "wort": "Brustflossen",
+      "stufe": "immer",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "",
+      "anmerkung": "",
+      "quelle": "Wortentscheidungen"
+    },
+    "brustmuskeln": {
+      "wort": "Brustmuskeln",
+      "stufe": "6-7",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "",
+      "anmerkung": "",
+      "quelle": "Wortentscheidungen"
+    },
+    "brutplätze": {
+      "wort": "Brutplätze",
+      "stufe": "6-7",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "",
+      "anmerkung": "",
+      "quelle": "Wortentscheidungen"
+    },
+    "brüten": {
+      "wort": "Brüten",
+      "stufe": "4-5",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "",
+      "anmerkung": "",
+      "quelle": "Wortentscheidungen"
+    },
+    "bühnenaufführung": {
+      "wort": "Bühnenaufführung",
+      "stufe": "6-7",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "",
+      "anmerkung": "",
+      "quelle": "Wortentscheidungen"
+    },
+    "calcium": {
+      "wort": "Calcium",
+      "stufe": "6-7",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "",
+      "anmerkung": "",
+      "quelle": "Wortentscheidungen"
+    },
+    "chance": {
+      "wort": "Chance",
+      "stufe": "4-5",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "",
+      "anmerkung": "",
+      "quelle": "Wortentscheidungen"
+    },
+    "chancengleichheit / benachteiligung": {
+      "wort": "Chancengleichheit / Benachteiligung",
+      "stufe": "immer",
+      "kurzerklaerung": "",
+      "ersatz": "gleiche Chancen / schlechter behandelt",
+      "bereich": "Gefühle",
+      "anmerkung": "",
+      "quelle": "Bekanntheitsliste_Entwurf"
+    },
+    "chemie": {
+      "wort": "Chemie",
+      "stufe": "8-10",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "",
+      "anmerkung": "",
+      "quelle": "Wortentscheidungen"
+    },
+    "chlorophyll": {
+      "wort": "Chlorophyll",
+      "stufe": "immer",
+      "kurzerklaerung": "ein grüner Farbstoff in den Blättern",
+      "ersatz": "grüner Farbstoff",
+      "bereich": "Pflanzen",
+      "anmerkung": "Kernbegriff darf stehen, wenn er mit „ein grüner Farbstoff“ eingeführt wird",
+      "quelle": "Bekanntheitsliste_Entwurf"
+    },
+    "computer": {
+      "wort": "Computer",
+      "stufe": "2-3",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "",
+      "anmerkung": "",
+      "quelle": "Bekanntheitsliste_Entwurf + Wortentscheidungen"
+    },
+    "dampf": {
+      "wort": "Dampf",
+      "stufe": "4-5",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "",
+      "anmerkung": "",
+      "quelle": "Bekanntheitsliste_Entwurf + Wortentscheidungen"
+    },
+    "darm": {
+      "wort": "Darm",
+      "stufe": "6-7",
+      "kurzerklaerung": "ein langer Schlauch im Bauch",
+      "ersatz": "langer Schlauch im Bauch",
+      "bereich": "Körper",
+      "anmerkung": "Ab 4–5 nennen und direkt erklären. Ab 6–7 ohne Erklärung.",
+      "quelle": "Bekanntheitsliste_Entwurf"
+    },
+    "diffusion": {
+      "wort": "Diffusion",
+      "stufe": "immer",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "",
+      "anmerkung": "",
+      "quelle": "Wortentscheidungen"
+    },
+    "dinosaurier": {
+      "wort": "Dinosaurier",
+      "stufe": "2-3",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "",
+      "anmerkung": "",
+      "quelle": "Wortentscheidungen"
+    },
+    "druck": {
+      "wort": "Druck",
+      "stufe": "6-7",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "",
+      "anmerkung": "",
+      "quelle": "Bekanntheitsliste_Entwurf + Wortentscheidungen"
+    },
+    "druckstellen": {
+      "wort": "Druckstellen",
+      "stufe": "6-7",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "",
+      "anmerkung": "",
+      "quelle": "Wortentscheidungen"
+    },
+    "druckwelle": {
+      "wort": "Druckwelle",
+      "stufe": "immer",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "",
+      "anmerkung": "",
+      "quelle": "Wortentscheidungen"
+    },
+    "durchgaren": {
+      "wort": "durchgaren",
+      "stufe": "8-10",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "",
+      "anmerkung": "",
+      "quelle": "Wortentscheidungen"
+    },
+    "durchsage": {
+      "wort": "Durchsage",
+      "stufe": "6-7",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "",
+      "anmerkung": "",
+      "quelle": "Wortentscheidungen"
+    },
+    "dämmerung": {
+      "wort": "Dämmerung",
+      "stufe": "6-7",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "",
+      "anmerkung": "",
+      "quelle": "Wortentscheidungen"
+    },
+    "dünndarm / dickdarm": {
+      "wort": "Dünndarm / Dickdarm",
+      "stufe": "8-10",
+      "kurzerklaerung": "Teile des langen Schlauchs im Bauch",
+      "ersatz": "Darm",
+      "bereich": "Körper",
+      "anmerkung": "",
+      "quelle": "Bekanntheitsliste_Entwurf"
+    },
+    "einladung": {
+      "wort": "Einladung",
+      "stufe": "4-5",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "",
+      "anmerkung": "",
+      "quelle": "Wortentscheidungen"
+    },
+    "eiskristalle": {
+      "wort": "Eiskristalle",
+      "stufe": "6-7",
+      "kurzerklaerung": "winzige Eisstückchen",
+      "ersatz": "winzige Eisstückchen",
+      "bereich": "Erde",
+      "anmerkung": "",
+      "quelle": "Bekanntheitsliste_Entwurf"
+    },
+    "eiweiß": {
+      "wort": "Eiweiß",
+      "stufe": "6-7",
+      "kurzerklaerung": "Baustoff für Muskeln",
+      "ersatz": "Baustoff",
+      "bereich": "Körper",
+      "anmerkung": "Nährstoff-Bedeutung, nicht das Ei",
+      "quelle": "Bekanntheitsliste_Entwurf"
+    },
+    "eizelle / befruchtung": {
+      "wort": "Eizelle / Befruchtung",
+      "stufe": "immer",
+      "kurzerklaerung": "",
+      "ersatz": "Samen entsteht",
+      "bereich": "Pflanzen",
+      "anmerkung": "",
+      "quelle": "Bekanntheitsliste_Entwurf"
+    },
+    "elektrische ladung": {
+      "wort": "elektrische Ladung",
+      "stufe": "immer",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "",
+      "anmerkung": "",
+      "quelle": "Bekanntheitsliste_Entwurf + Wortentscheidungen"
+    },
+    "elektronen": {
+      "wort": "Elektronen",
+      "stufe": "immer",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "",
+      "anmerkung": "",
+      "quelle": "Bekanntheitsliste_Entwurf + Wortentscheidungen"
+    },
+    "embryo": {
+      "wort": "Embryo",
+      "stufe": "immer",
+      "kurzerklaerung": "",
+      "ersatz": "junge Pflanze",
+      "bereich": "Pflanzen",
+      "anmerkung": "",
+      "quelle": "Bekanntheitsliste_Entwurf"
+    },
+    "empathie": {
+      "wort": "Empathie",
+      "stufe": "immer",
+      "kurzerklaerung": "sich in andere hineinfühlen",
+      "ersatz": "Mitgefühl",
+      "bereich": "Körper",
+      "anmerkung": "",
+      "quelle": "Bekanntheitsliste_Entwurf"
+    },
+    "energie": {
+      "wort": "Energie",
+      "stufe": "6-7",
+      "kurzerklaerung": "Kraft, mit der der Körper arbeitet",
+      "ersatz": "Kraft",
+      "bereich": "Körper",
+      "anmerkung": "",
+      "quelle": "Bekanntheitsliste_Entwurf"
+    },
+    "entschuldigung": {
+      "wort": "Entschuldigung",
+      "stufe": "4-5",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "Gefühle",
+      "anmerkung": "",
+      "quelle": "Bekanntheitsliste_Entwurf"
+    },
+    "erbsenhülse": {
+      "wort": "Erbsenhülse",
+      "stufe": "6-7",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "",
+      "anmerkung": "",
+      "quelle": "Wortentscheidungen"
+    },
+    "erdkruste": {
+      "wort": "Erdkruste",
+      "stufe": "6-7",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "Natur",
+      "anmerkung": "Nachtrag Zusatz-Piloten 28.10.2026",
+      "quelle": "Bekanntheitsliste_Entwurf"
+    },
+    "erdrotation": {
+      "wort": "Erdrotation",
+      "stufe": "immer",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "",
+      "anmerkung": "",
+      "quelle": "Wortentscheidungen"
+    },
+    "erforschen": {
+      "wort": "erforschen",
+      "stufe": "4-5",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "",
+      "anmerkung": "",
+      "quelle": "Wortentscheidungen"
+    },
+    "ernten": {
+      "wort": "ernten",
+      "stufe": "4-5",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "",
+      "anmerkung": "",
+      "quelle": "Wortentscheidungen"
+    },
+    "experimente": {
+      "wort": "Experimente",
+      "stufe": "6-7",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "",
+      "anmerkung": "",
+      "quelle": "Wortentscheidungen"
+    },
+    "fair": {
+      "wort": "fair",
+      "stufe": "2-3",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "",
+      "anmerkung": "",
+      "quelle": "Bekanntheitsliste_Entwurf + Wortentscheidungen"
+    },
+    "fairness": {
+      "wort": "Fairness",
+      "stufe": "6-7",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "",
+      "anmerkung": "",
+      "quelle": "Wortentscheidungen"
+    },
+    "feucht / feuchtigkeit": {
+      "wort": "feucht / Feuchtigkeit",
+      "stufe": "6-7",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "",
+      "anmerkung": "",
+      "quelle": "Wortentscheidungen"
+    },
+    "feuchtgebiete": {
+      "wort": "Feuchtgebiete",
+      "stufe": "6-7",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "Natur",
+      "anmerkung": "Nachtrag Zusatz-Piloten 28.10.2026",
+      "quelle": "Bekanntheitsliste_Entwurf"
+    },
+    "filtern": {
+      "wort": "filtern",
+      "stufe": "6-7",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "",
+      "anmerkung": "",
+      "quelle": "Wortentscheidungen"
+    },
+    "fleischfresser": {
+      "wort": "Fleischfresser",
+      "stufe": "4-5",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "Natur",
+      "anmerkung": "Nachtrag Zusatz-Piloten 28.10.2026",
+      "quelle": "Bekanntheitsliste_Entwurf"
+    },
+    "floskel / groll / wehmut / strategie": {
+      "wort": "Floskel / Groll / Wehmut / Strategie",
+      "stufe": "immer",
+      "kurzerklaerung": "",
+      "ersatz": "leere Worte / Ärger / Traurigkeit / Weg",
+      "bereich": "Gefühle",
+      "anmerkung": "",
+      "quelle": "Bekanntheitsliste_Entwurf"
+    },
+    "flossen": {
+      "wort": "Flossen",
+      "stufe": "4-5",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "",
+      "anmerkung": "",
+      "quelle": "Wortentscheidungen"
+    },
+    "flüssigkeit": {
+      "wort": "Flüssigkeit",
+      "stufe": "6-7",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "",
+      "anmerkung": "",
+      "quelle": "Wortentscheidungen"
+    },
+    "flüssigkeitsdruck": {
+      "wort": "Flüssigkeitsdruck",
+      "stufe": "immer",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "",
+      "anmerkung": "",
+      "quelle": "Wortentscheidungen"
+    },
+    "flüssigkeitsthermometer": {
+      "wort": "Flüssigkeitsthermometer",
+      "stufe": "immer",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "",
+      "anmerkung": "",
+      "quelle": "Wortentscheidungen"
+    },
+    "fortpflanzung": {
+      "wort": "Fortpflanzung",
+      "stufe": "8-10",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "",
+      "anmerkung": "",
+      "quelle": "Wortentscheidungen"
+    },
+    "fossilien": {
+      "wort": "Fossilien",
+      "stufe": "8-10",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "",
+      "anmerkung": "",
+      "quelle": "Wortentscheidungen"
+    },
+    "freudenmeldung": {
+      "wort": "Freudenmeldung",
+      "stufe": "vermeiden",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "",
+      "anmerkung": "",
+      "quelle": "Wortentscheidungen"
+    },
+    "freudenschilder": {
+      "wort": "Freudenschilder",
+      "stufe": "vermeiden",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "",
+      "anmerkung": "",
+      "quelle": "Wortentscheidungen"
+    },
+    "front (wetter)": {
+      "wort": "Front (Wetter)",
+      "stufe": "immer",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "",
+      "anmerkung": "",
+      "quelle": "Bekanntheitsliste_Entwurf + Wortentscheidungen"
+    },
+    "fruchtknoten / stempel / narbe / staubblätter": {
+      "wort": "Fruchtknoten / Stempel / Narbe / Staubblätter",
+      "stufe": "immer",
+      "kurzerklaerung": "Teile der Blüte",
+      "ersatz": "Mitte der Blüte",
+      "bereich": "Pflanzen",
+      "anmerkung": "bei 8–10: höchstens zwei, jedes erklärt",
+      "quelle": "Bekanntheitsliste_Entwurf"
+    },
+    "fruchtwand": {
+      "wort": "Fruchtwand",
+      "stufe": "immer",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "",
+      "anmerkung": "",
+      "quelle": "Wortentscheidungen"
+    },
+    "frustration": {
+      "wort": "Frustration",
+      "stufe": "6-7",
+      "kurzerklaerung": "Ärger, wenn etwas nicht klappt",
+      "ersatz": "Ärger, wenn etwas nicht klappt",
+      "bereich": "Gefühle",
+      "anmerkung": "",
+      "quelle": "Bekanntheitsliste_Entwurf"
+    },
+    "fußabdruck": {
+      "wort": "Fußabdruck",
+      "stufe": "4-5",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "",
+      "anmerkung": "",
+      "quelle": "Wortentscheidungen"
+    },
+    "fürsorge": {
+      "wort": "Fürsorge",
+      "stufe": "8-10",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "",
+      "anmerkung": "",
+      "quelle": "Wortentscheidungen"
+    },
+    "galaxie": {
+      "wort": "Galaxie",
+      "stufe": "8-10",
+      "kurzerklaerung": "eine riesige Sammlung von Sternen",
+      "ersatz": "riesige Sammlung aus Sternen",
+      "bereich": "Erde",
+      "anmerkung": "",
+      "quelle": "Bekanntheitsliste_Entwurf"
+    },
+    "gase": {
+      "wort": "Gase",
+      "stufe": "6-7",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "Natur",
+      "anmerkung": "Nachtrag Zusatz-Piloten 28.10.2026 (Stufe geschätzt)",
+      "quelle": "Bekanntheitsliste_Entwurf"
+    },
+    "gashülle": {
+      "wort": "Gashülle",
+      "stufe": "8-10",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "",
+      "anmerkung": "",
+      "quelle": "Wortentscheidungen"
+    },
+    "gaskugel": {
+      "wort": "Gaskugel",
+      "stufe": "8-10",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "",
+      "anmerkung": "",
+      "quelle": "Wortentscheidungen"
+    },
+    "geborgenheit": {
+      "wort": "Geborgenheit",
+      "stufe": "8-10",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "",
+      "anmerkung": "",
+      "quelle": "Wortentscheidungen"
+    },
+    "geflügel": {
+      "wort": "Geflügel",
+      "stufe": "8-10",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "",
+      "anmerkung": "",
+      "quelle": "Wortentscheidungen"
+    },
+    "gefühlsausdruck": {
+      "wort": "Gefühlsausdruck",
+      "stufe": "8-10",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "",
+      "anmerkung": "",
+      "quelle": "Wortentscheidungen"
+    },
+    "gehirn": {
+      "wort": "Gehirn",
+      "stufe": "4-5",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "",
+      "anmerkung": "",
+      "quelle": "Bekanntheitsliste_Entwurf + Wortentscheidungen"
+    },
+    "gelenk": {
+      "wort": "Gelenk",
+      "stufe": "4-5",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "",
+      "anmerkung": "",
+      "quelle": "Bekanntheitsliste_Entwurf + Wortentscheidungen"
+    },
+    "gemisch": {
+      "wort": "Gemisch",
+      "stufe": "6-7",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "Natur",
+      "anmerkung": "Nachtrag Zusatz-Piloten 28.10.2026",
+      "quelle": "Bekanntheitsliste_Entwurf"
+    },
+    "gepäck": {
+      "wort": "Gepäck",
+      "stufe": "4-5",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "",
+      "anmerkung": "",
+      "quelle": "Wortentscheidungen"
+    },
+    "gestein": {
+      "wort": "Gestein",
+      "stufe": "6-7",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "",
+      "anmerkung": "",
+      "quelle": "Wortentscheidungen"
+    },
+    "gesteinskruste": {
+      "wort": "Gesteinskruste",
+      "stufe": "8-10",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "",
+      "anmerkung": "",
+      "quelle": "Wortentscheidungen"
+    },
+    "getreide": {
+      "wort": "Getreide",
+      "stufe": "nein",
+      "kurzerklaerung": "Weizen, Reis, Mais",
+      "ersatz": "Weizen, Reis, Mais",
+      "bereich": "Pflanzen",
+      "anmerkung": "",
+      "quelle": "Bekanntheitsliste_Entwurf"
+    },
+    "gewebe": {
+      "wort": "Gewebe",
+      "stufe": "8-10",
+      "kurzerklaerung": "",
+      "ersatz": "Muskeln, Haut o. Ä. nennen",
+      "bereich": "Körper",
+      "anmerkung": "",
+      "quelle": "Bekanntheitsliste_Entwurf"
+    },
+    "gleichgewicht": {
+      "wort": "Gleichgewicht",
+      "stufe": "4-5",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "Natur",
+      "anmerkung": "Nachtrag Zusatz-Piloten 28.10.2026",
+      "quelle": "Bekanntheitsliste_Entwurf"
+    },
+    "gleichgewichtssinn": {
+      "wort": "Gleichgewichtssinn",
+      "stufe": "8-10",
+      "kurzerklaerung": "der Sinn, der dich aufrecht hält",
+      "ersatz": "Sinn, der dich aufrecht hält",
+      "bereich": "Körper",
+      "anmerkung": "",
+      "quelle": "Bekanntheitsliste_Entwurf"
+    },
+    "grundwasser": {
+      "wort": "Grundwasser",
+      "stufe": "8-10",
+      "kurzerklaerung": "Wasser unter der Erde",
+      "ersatz": "Wasser unter der Erde",
+      "bereich": "Erde",
+      "anmerkung": "",
+      "quelle": "Bekanntheitsliste_Entwurf"
+    },
+    "handgelenk": {
+      "wort": "Handgelenk",
+      "stufe": "4-5",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "",
+      "anmerkung": "",
+      "quelle": "Wortentscheidungen"
+    },
+    "herz": {
+      "wort": "Herz",
+      "stufe": "2-3",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "Körper",
+      "anmerkung": "Skill-Regel: ab 2-3 bekannt",
+      "quelle": "Skill-Regel"
+    },
+    "herzkammer": {
+      "wort": "Herzkammer",
+      "stufe": "immer",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "",
+      "anmerkung": "",
+      "quelle": "Bekanntheitsliste_Entwurf + Wortentscheidungen"
+    },
+    "himmelskörper": {
+      "wort": "Himmelskörper",
+      "stufe": "8-10",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "",
+      "anmerkung": "",
+      "quelle": "Bekanntheitsliste_Entwurf + Wortentscheidungen"
+    },
+    "honigbienen": {
+      "wort": "Honigbienen",
+      "stufe": "4-5",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "",
+      "anmerkung": "",
+      "quelle": "Wortentscheidungen"
+    },
+    "horizont": {
+      "wort": "Horizont",
+      "stufe": "6-7",
+      "kurzerklaerung": "die Linie, wo Himmel und Erde sich treffen",
+      "ersatz": "Linie, wo Himmel und Erde sich treffen",
+      "bereich": "Erde",
+      "anmerkung": "",
+      "quelle": "Bekanntheitsliste_Entwurf"
+    },
+    "hormone / stresshormone": {
+      "wort": "Hormone / Stresshormone",
+      "stufe": "immer",
+      "kurzerklaerung": "",
+      "ersatz": "Stoffe im Blut, die den Körper antreiben",
+      "bereich": "Körper",
+      "anmerkung": "",
+      "quelle": "Bekanntheitsliste_Entwurf"
+    },
+    "hydraulik": {
+      "wort": "Hydraulik",
+      "stufe": "immer",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "",
+      "anmerkung": "",
+      "quelle": "Wortentscheidungen"
+    },
+    "hülle": {
+      "wort": "Hülle",
+      "stufe": "4-5",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "",
+      "anmerkung": "",
+      "quelle": "Wortentscheidungen"
+    },
+    "hülsenfrüchte": {
+      "wort": "Hülsenfrüchte",
+      "stufe": "8-10",
+      "kurzerklaerung": "Bohnen, Erbsen, Linsen",
+      "ersatz": "Bohnen und Linsen",
+      "bereich": "Pflanzen",
+      "anmerkung": "",
+      "quelle": "Bekanntheitsliste_Entwurf"
+    },
+    "ich-sätze": {
+      "wort": "Ich-Sätze",
+      "stufe": "immer",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "",
+      "anmerkung": "",
+      "quelle": "Wortentscheidungen"
+    },
+    "infrarot / röntgenstrahlen": {
+      "wort": "Infrarot / Röntgenstrahlen",
+      "stufe": "immer",
+      "kurzerklaerung": "",
+      "ersatz": "unsichtbare Wärmestrahlen",
+      "bereich": "Erde",
+      "anmerkung": "",
+      "quelle": "Bekanntheitsliste_Entwurf"
+    },
+    "kakaobaum": {
+      "wort": "Kakaobaum",
+      "stufe": "4-5",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "",
+      "anmerkung": "",
+      "quelle": "Wortentscheidungen"
+    },
+    "kakaobohnen": {
+      "wort": "Kakaobohnen",
+      "stufe": "6-7",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "",
+      "anmerkung": "",
+      "quelle": "Wortentscheidungen"
+    },
+    "keim / keimen": {
+      "wort": "Keim / Keimen",
+      "stufe": "8-10",
+      "kurzerklaerung": "die junge Pflanze im Samen",
+      "ersatz": "junges Pflänzchen",
+      "bereich": "Pflanzen",
+      "anmerkung": "",
+      "quelle": "Bekanntheitsliste_Entwurf"
+    },
+    "keime (hygiene)": {
+      "wort": "Keime (Hygiene)",
+      "stufe": "8-10",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "",
+      "anmerkung": "",
+      "quelle": "Bekanntheitsliste_Entwurf + Wortentscheidungen"
+    },
+    "keimung": {
+      "wort": "Keimung",
+      "stufe": "immer",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "",
+      "anmerkung": "",
+      "quelle": "Wortentscheidungen"
+    },
+    "keimwurzel": {
+      "wort": "Keimwurzel",
+      "stufe": "immer",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "",
+      "anmerkung": "",
+      "quelle": "Wortentscheidungen"
+    },
+    "kern (bei wasserstoff und helium)": {
+      "wort": "Kern (bei Wasserstoff und Helium)",
+      "stufe": "6-7",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "",
+      "anmerkung": "",
+      "quelle": "Wortentscheidungen"
+    },
+    "kernfusion / plasma": {
+      "wort": "Kernfusion / Plasma",
+      "stufe": "immer",
+      "kurzerklaerung": "",
+      "ersatz": "weglassen / heißes Gas",
+      "bereich": "Erde",
+      "anmerkung": "",
+      "quelle": "Bekanntheitsliste_Entwurf"
+    },
+    "klima": {
+      "wort": "klima",
+      "stufe": "4-5",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "",
+      "anmerkung": "",
+      "quelle": "Wortentscheidungen"
+    },
+    "klingeldienst": {
+      "wort": "Klingeldienst",
+      "stufe": "6-7",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "",
+      "anmerkung": "",
+      "quelle": "Wortentscheidungen"
+    },
+    "knorpel": {
+      "wort": "Knorpel",
+      "stufe": "8-10",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "",
+      "anmerkung": "",
+      "quelle": "Wortentscheidungen"
+    },
+    "kohlendioxid": {
+      "wort": "kohlendioxid",
+      "stufe": "immer",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "",
+      "anmerkung": "",
+      "quelle": "Wortentscheidungen"
+    },
+    "kohlenhydrate": {
+      "wort": "Kohlenhydrate",
+      "stufe": "immer",
+      "kurzerklaerung": "",
+      "ersatz": "Brot, Nudeln, Kartoffeln nennen",
+      "bereich": "Körper",
+      "anmerkung": "",
+      "quelle": "Bekanntheitsliste_Entwurf"
+    },
+    "kohlenstoffdioxid": {
+      "wort": "Kohlenstoffdioxid",
+      "stufe": "immer",
+      "kurzerklaerung": "ein Gas in der Luft, beim Ausatmen ein Abfallgas",
+      "ersatz": "Abfallgas",
+      "bereich": "Körper",
+      "anmerkung": "Kernbegriff nur, wenn die Frage danach fragt",
+      "quelle": "Bekanntheitsliste_Entwurf"
+    },
+    "kompromiss": {
+      "wort": "Kompromiss",
+      "stufe": "8-10",
+      "kurzerklaerung": "beide geben etwas nach",
+      "ersatz": "gemeinsame Lösung",
+      "bereich": "Gefühle",
+      "anmerkung": "",
+      "quelle": "Bekanntheitsliste_Entwurf"
+    },
+    "kondensation": {
+      "wort": "kondensation",
+      "stufe": "immer",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "",
+      "anmerkung": "",
+      "quelle": "Wortentscheidungen"
+    },
+    "kondensieren": {
+      "wort": "kondensieren",
+      "stufe": "immer",
+      "kurzerklaerung": "Dampf wird zu Tröpfchen",
+      "ersatz": "zu Tröpfchen werden",
+      "bereich": "Erde",
+      "anmerkung": "Fachverb",
+      "quelle": "Bekanntheitsliste_Entwurf"
+    },
+    "kraft": {
+      "wort": "Kraft",
+      "stufe": "nein",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "",
+      "anmerkung": "",
+      "quelle": "Wortentscheidungen"
+    },
+    "kraftstoff": {
+      "wort": "Kraftstoff",
+      "stufe": "6-7",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "",
+      "anmerkung": "",
+      "quelle": "Wortentscheidungen"
+    },
+    "krankheitserreger": {
+      "wort": "Krankheitserreger",
+      "stufe": "8-10",
+      "kurzerklaerung": "winzige Krankmacher",
+      "ersatz": "winzige Krankmacher",
+      "bereich": "Körper",
+      "anmerkung": "",
+      "quelle": "Bekanntheitsliste_Entwurf"
+    },
+    "krater": {
+      "wort": "Krater",
+      "stufe": "6-7",
+      "kurzerklaerung": "eine runde Mulde",
+      "ersatz": "runde Mulde",
+      "bereich": "Erde",
+      "anmerkung": "",
+      "quelle": "Bekanntheitsliste_Entwurf"
+    },
+    "kreisen": {
+      "wort": "kreisen",
+      "stufe": "4-5",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "",
+      "anmerkung": "",
+      "quelle": "Wortentscheidungen"
+    },
+    "kreislauf": {
+      "wort": "Kreislauf",
+      "stufe": "6-7",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "Natur",
+      "anmerkung": "Nachtrag Zusatz-Piloten 28.10.2026",
+      "quelle": "Bekanntheitsliste_Entwurf"
+    },
+    "kunstvorstellung": {
+      "wort": "Kunstvorstellung",
+      "stufe": "vermeiden",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "",
+      "anmerkung": "",
+      "quelle": "Wortentscheidungen"
+    },
+    "körpersprache": {
+      "wort": "Körpersprache",
+      "stufe": "8-10",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "",
+      "anmerkung": "",
+      "quelle": "Wortentscheidungen"
+    },
+    "landegerät": {
+      "wort": "Landegerät",
+      "stufe": "6-7",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "",
+      "anmerkung": "",
+      "quelle": "Wortentscheidungen"
+    },
+    "lebensgemeinschaft": {
+      "wort": "Lebensgemeinschaft",
+      "stufe": "6-7",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "",
+      "anmerkung": "",
+      "quelle": "Wortentscheidungen"
+    },
+    "lebensgrundlage": {
+      "wort": "Lebensgrundlage",
+      "stufe": "6-7",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "Natur",
+      "anmerkung": "Nachtrag Zusatz-Piloten 28.10.2026",
+      "quelle": "Bekanntheitsliste_Entwurf"
+    },
+    "lebensraum": {
+      "wort": "Lebensraum",
+      "stufe": "4-5",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "Natur",
+      "anmerkung": "Nachtrag Zusatz-Piloten 28.10.2026 (Stufe geschätzt)",
+      "quelle": "Bekanntheitsliste_Entwurf"
+    },
+    "lebewesen": {
+      "wort": "Lebewesen",
+      "stufe": "6-7",
+      "kurzerklaerung": "",
+      "ersatz": "etwas, das lebt und wächst",
+      "bereich": "Pflanzen",
+      "anmerkung": "",
+      "quelle": "Bekanntheitsliste_Entwurf"
+    },
+    "leitungsnetz": {
+      "wort": "Leitungsnetz",
+      "stufe": "8-10",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "",
+      "anmerkung": "",
+      "quelle": "Wortentscheidungen"
+    },
+    "lichtenergie": {
+      "wort": "Lichtenergie",
+      "stufe": "8-10",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "",
+      "anmerkung": "",
+      "quelle": "Wortentscheidungen"
+    },
+    "linse": {
+      "wort": "Linse",
+      "stufe": "nein",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "",
+      "anmerkung": "",
+      "quelle": "Bekanntheitsliste_Entwurf + Wortentscheidungen"
+    },
+    "luftdruck": {
+      "wort": "Luftdruck",
+      "stufe": "8-10",
+      "kurzerklaerung": "das Gewicht der Luft",
+      "ersatz": "weglassen",
+      "bereich": "Erde",
+      "anmerkung": "",
+      "quelle": "Bekanntheitsliste_Entwurf"
+    },
+    "luftfeuchtigkeit": {
+      "wort": "luftfeuchtigkeit",
+      "stufe": "6-7",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "",
+      "anmerkung": "",
+      "quelle": "Wortentscheidungen"
+    },
+    "lufthülle": {
+      "wort": "Lufthülle",
+      "stufe": "4-5",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "Erde",
+      "anmerkung": "",
+      "quelle": "Bekanntheitsliste_Entwurf"
+    },
+    "luftmassen": {
+      "wort": "Luftmassen",
+      "stufe": "8-10",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "",
+      "anmerkung": "",
+      "quelle": "Wortentscheidungen"
+    },
+    "lunge": {
+      "wort": "Lunge",
+      "stufe": "4-5",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "Körper",
+      "anmerkung": "",
+      "quelle": "Bekanntheitsliste_Entwurf"
+    },
+    "lösung": {
+      "wort": "Lösung",
+      "stufe": "nein",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "",
+      "anmerkung": "",
+      "quelle": "Wortentscheidungen"
+    },
+    "magen": {
+      "wort": "Magen",
+      "stufe": "4-5",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "Körper",
+      "anmerkung": "Vor der Trennung gemeinsam mit Darm gezählt: 12 Vorkommen, davon 1 unterhalb der Stufe.",
+      "quelle": "Bekanntheitsliste_Entwurf"
+    },
+    "magensaft": {
+      "wort": "Magensaft",
+      "stufe": "immer",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "",
+      "anmerkung": "",
+      "quelle": "Wortentscheidungen"
+    },
+    "magma": {
+      "wort": "Magma",
+      "stufe": "8-10",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "",
+      "anmerkung": "",
+      "quelle": "Wortentscheidungen"
+    },
+    "masse": {
+      "wort": "Masse",
+      "stufe": "8-10",
+      "kurzerklaerung": "",
+      "ersatz": "Gewicht",
+      "bereich": "Erde",
+      "anmerkung": "",
+      "quelle": "Bekanntheitsliste_Entwurf"
+    },
+    "medikamente": {
+      "wort": "Medikamente",
+      "stufe": "4-5",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "Natur",
+      "anmerkung": "Nachtrag Zusatz-Piloten 28.10.2026",
+      "quelle": "Bekanntheitsliste_Entwurf"
+    },
+    "meinung": {
+      "wort": "Meinung",
+      "stufe": "4-5",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "",
+      "anmerkung": "",
+      "quelle": "Wortentscheidungen"
+    },
+    "messfühler": {
+      "wort": "Messfühler",
+      "stufe": "immer",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "",
+      "anmerkung": "",
+      "quelle": "Wortentscheidungen"
+    },
+    "meteor": {
+      "wort": "Meteor",
+      "stufe": "6-7",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "",
+      "anmerkung": "",
+      "quelle": "Wortentscheidungen"
+    },
+    "meteorit": {
+      "wort": "Meteorit",
+      "stufe": "6-7",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "",
+      "anmerkung": "",
+      "quelle": "Wortentscheidungen"
+    },
+    "meteoroid": {
+      "wort": "Meteoroid",
+      "stufe": "immer",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "",
+      "anmerkung": "",
+      "quelle": "Wortentscheidungen"
+    },
+    "meteorologe": {
+      "wort": "Meteorologe",
+      "stufe": "8-10",
+      "kurzerklaerung": "Wetterforscher",
+      "ersatz": "Wetterforscher",
+      "bereich": "Erde",
+      "anmerkung": "",
+      "quelle": "Bekanntheitsliste_Entwurf"
+    },
+    "mimik": {
+      "wort": "Mimik",
+      "stufe": "immer",
+      "kurzerklaerung": "",
+      "ersatz": "Gesichtsausdruck",
+      "bereich": "Erde",
+      "anmerkung": "",
+      "quelle": "Bekanntheitsliste_Entwurf"
+    },
+    "mineralstoffe": {
+      "wort": "Mineralstoffe",
+      "stufe": "8-10",
+      "kurzerklaerung": "nützliche Stoffe aus dem Boden oder Essen",
+      "ersatz": "nützliche Stoffe",
+      "bereich": "Körper",
+      "anmerkung": "",
+      "quelle": "Bekanntheitsliste_Entwurf"
+    },
+    "missverständnis": {
+      "wort": "Missverständnis",
+      "stufe": "6-7",
+      "kurzerklaerung": "etwas falsch verstanden",
+      "ersatz": "etwas falsch verstanden",
+      "bereich": "Gefühle",
+      "anmerkung": "",
+      "quelle": "Bekanntheitsliste_Entwurf"
+    },
+    "moleküle": {
+      "wort": "Moleküle",
+      "stufe": "immer",
+      "kurzerklaerung": "",
+      "ersatz": "winzige Teilchen",
+      "bereich": "Erde",
+      "anmerkung": "",
+      "quelle": "Bekanntheitsliste_Entwurf"
+    },
+    "mondphasen": {
+      "wort": "Mondphasen",
+      "stufe": "8-10",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "",
+      "anmerkung": "",
+      "quelle": "Wortentscheidungen"
+    },
+    "moore": {
+      "wort": "Moore",
+      "stufe": "6-7",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "Natur",
+      "anmerkung": "Nachtrag Zusatz-Piloten 28.10.2026",
+      "quelle": "Bekanntheitsliste_Entwurf"
+    },
+    "moose / seerosen": {
+      "wort": "Moose / Seerosen",
+      "stufe": "6-7",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "Natur",
+      "anmerkung": "Nachtrag Zusatz-Piloten 28.10.2026",
+      "quelle": "Bekanntheitsliste_Entwurf"
+    },
+    "muskel": {
+      "wort": "Muskel",
+      "stufe": "4-5",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "",
+      "anmerkung": "",
+      "quelle": "Bekanntheitsliste_Entwurf + Wortentscheidungen"
+    },
+    "muskelgewebe": {
+      "wort": "Muskelgewebe",
+      "stufe": "8-10",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "",
+      "anmerkung": "",
+      "quelle": "Wortentscheidungen"
+    },
+    "mutterkuchen": {
+      "wort": "Mutterkuchen",
+      "stufe": "immer",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "",
+      "anmerkung": "",
+      "quelle": "Wortentscheidungen"
+    },
+    "nabelschnur": {
+      "wort": "Nabelschnur",
+      "stufe": "6-7",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "",
+      "anmerkung": "",
+      "quelle": "Wortentscheidungen"
+    },
+    "nabelschnurrest": {
+      "wort": "Nabelschnurrest",
+      "stufe": "8-10",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "",
+      "anmerkung": "",
+      "quelle": "Wortentscheidungen"
+    },
+    "nahrungskette": {
+      "wort": "Nahrungskette",
+      "stufe": "6-7",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "Natur",
+      "anmerkung": "Nachtrag Zusatz-Piloten 28.10.2026 (Stufe geschätzt)",
+      "quelle": "Bekanntheitsliste_Entwurf"
+    },
+    "naturwissenschaften": {
+      "wort": "Naturwissenschaften",
+      "stufe": "6-7",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "",
+      "anmerkung": "",
+      "quelle": "Wortentscheidungen"
+    },
+    "nektar": {
+      "wort": "Nektar",
+      "stufe": "6-7",
+      "kurzerklaerung": "süßer Saft in der Blüte",
+      "ersatz": "süßer Saft",
+      "bereich": "Pflanzen",
+      "anmerkung": "",
+      "quelle": "Bekanntheitsliste_Entwurf"
+    },
+    "nerven": {
+      "wort": "Nerven",
+      "stufe": "8-10",
+      "kurzerklaerung": "dünne Leitungen, die Nachrichten weitergeben",
+      "ersatz": "dünne Leitungen",
+      "bereich": "Körper",
+      "anmerkung": "",
+      "quelle": "Bekanntheitsliste_Entwurf"
+    },
+    "nervosität": {
+      "wort": "Nervosität",
+      "stufe": "8-10",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "",
+      "anmerkung": "",
+      "quelle": "Wortentscheidungen"
+    },
+    "nervös": {
+      "wort": "nervös",
+      "stufe": "6-7",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "",
+      "anmerkung": "",
+      "quelle": "Wortentscheidungen"
+    },
+    "neumond": {
+      "wort": "Neumond",
+      "stufe": "6-7",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "",
+      "anmerkung": "",
+      "quelle": "Bekanntheitsliste_Entwurf + Wortentscheidungen"
+    },
+    "neuroplastizität / interozeption": {
+      "wort": "Neuroplastizität / Interozeption",
+      "stufe": "vermeiden",
+      "kurzerklaerung": "",
+      "ersatz": "weglassen",
+      "bereich": "Körper",
+      "anmerkung": "kein Fachwort für diese Zielgruppe",
+      "quelle": "Bekanntheitsliste_Entwurf"
+    },
+    "niederschlag": {
+      "wort": "Niederschlag",
+      "stufe": "6-7",
+      "kurzerklaerung": "",
+      "ersatz": "Regen und Schnee",
+      "bereich": "Erde",
+      "anmerkung": "",
+      "quelle": "Bekanntheitsliste_Entwurf"
+    },
+    "nieren": {
+      "wort": "Nieren",
+      "stufe": "8-10",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "",
+      "anmerkung": "",
+      "quelle": "Wortentscheidungen"
+    },
+    "nutzpflanzen": {
+      "wort": "Nutzpflanzen",
+      "stufe": "8-10",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "",
+      "anmerkung": "",
+      "quelle": "Wortentscheidungen"
+    },
+    "nährstoffe": {
+      "wort": "Nährstoffe",
+      "stufe": "4-5",
+      "kurzerklaerung": "nützliche Teile im Essen",
+      "ersatz": "nützliche Stoffe",
+      "bereich": "Körper",
+      "anmerkung": "",
+      "quelle": "Bekanntheitsliste_Entwurf + Wortentscheidungen"
+    },
+    "obstbauern": {
+      "wort": "Obstbauern",
+      "stufe": "4-5",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "",
+      "anmerkung": "",
+      "quelle": "Wortentscheidungen"
+    },
+    "organ": {
+      "wort": "Organ",
+      "stufe": "8-10",
+      "kurzerklaerung": "ein Körperteil mit einer festen Aufgabe",
+      "ersatz": "Körperteil (Herz, Lunge, Magen)",
+      "bereich": "Körper",
+      "anmerkung": "",
+      "quelle": "Bekanntheitsliste_Entwurf"
+    },
+    "organsystem": {
+      "wort": "Organsystem",
+      "stufe": "immer",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "",
+      "anmerkung": "",
+      "quelle": "Wortentscheidungen"
+    },
+    "parasiten": {
+      "wort": "Parasiten",
+      "stufe": "immer",
+      "kurzerklaerung": "Lebewesen, die in anderen leben und schaden",
+      "ersatz": "winzige Krankmacher",
+      "bereich": "Körper",
+      "anmerkung": "",
+      "quelle": "Bekanntheitsliste_Entwurf"
+    },
+    "perspektive": {
+      "wort": "Perspektive",
+      "stufe": "immer",
+      "kurzerklaerung": "",
+      "ersatz": "Sicht",
+      "bereich": "Gefühle",
+      "anmerkung": "",
+      "quelle": "Bekanntheitsliste_Entwurf"
+    },
+    "pflanzenfresser": {
+      "wort": "Pflanzenfresser",
+      "stufe": "4-5",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "Natur",
+      "anmerkung": "Nachtrag Zusatz-Piloten 28.10.2026",
+      "quelle": "Bekanntheitsliste_Entwurf"
+    },
+    "pflanzenkunde": {
+      "wort": "Pflanzenkunde",
+      "stufe": "8-10",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "",
+      "anmerkung": "",
+      "quelle": "Wortentscheidungen"
+    },
+    "photosynthese": {
+      "wort": "Photosynthese",
+      "stufe": "immer",
+      "kurzerklaerung": "so macht die Pflanze mit Licht Zucker",
+      "ersatz": "Zucker herstellen",
+      "bereich": "Pflanzen",
+      "anmerkung": "Kernbegriff darf stehen, wenn die Frage danach fragt",
+      "quelle": "Bekanntheitsliste_Entwurf"
+    },
+    "pilze": {
+      "wort": "Pilze",
+      "stufe": "4-5",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "Natur",
+      "anmerkung": "Nachtrag Zusatz-Piloten 28.10.2026 (Stufe geschätzt)",
+      "quelle": "Bekanntheitsliste_Entwurf"
+    },
+    "planet": {
+      "wort": "Planet",
+      "stufe": "4-5",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "Erde",
+      "anmerkung": "",
+      "quelle": "Bekanntheitsliste_Entwurf"
+    },
+    "plantage": {
+      "wort": "Plantage",
+      "stufe": "immer",
+      "kurzerklaerung": "ein großes Feld mit Obstbäumen",
+      "ersatz": "große Felder",
+      "bereich": "Pflanzen",
+      "anmerkung": "",
+      "quelle": "Bekanntheitsliste_Entwurf"
+    },
+    "plus / minus": {
+      "wort": "Plus / Minus",
+      "stufe": "immer",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "",
+      "anmerkung": "",
+      "quelle": "Wortentscheidungen"
+    },
+    "pole": {
+      "wort": "Pole",
+      "stufe": "6-7",
+      "kurzerklaerung": "ganz oben und ganz unten auf der Erde",
+      "ersatz": "ganz oben und ganz unten auf der Erde",
+      "bereich": "Erde",
+      "anmerkung": "",
+      "quelle": "Bekanntheitsliste_Entwurf"
+    },
+    "pollen": {
+      "wort": "Pollen",
+      "stufe": "6-7",
+      "kurzerklaerung": "gelber Blütenstaub",
+      "ersatz": "Blütenstaub",
+      "bereich": "Pflanzen",
+      "anmerkung": "",
+      "quelle": "Bekanntheitsliste_Entwurf"
+    },
+    "pollenschlauch": {
+      "wort": "Pollenschlauch",
+      "stufe": "immer",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "",
+      "anmerkung": "",
+      "quelle": "Wortentscheidungen"
+    },
+    "prognose": {
+      "wort": "Prognose",
+      "stufe": "8-10",
+      "kurzerklaerung": "",
+      "ersatz": "Vorhersage",
+      "bereich": "Erde",
+      "anmerkung": "",
+      "quelle": "Bekanntheitsliste_Entwurf"
+    },
+    "publikum": {
+      "wort": "Publikum",
+      "stufe": "6-7",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "",
+      "anmerkung": "",
+      "quelle": "Wortentscheidungen"
+    },
+    "puls": {
+      "wort": "Puls",
+      "stufe": "6-7",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "",
+      "anmerkung": "",
+      "quelle": "Wortentscheidungen"
+    },
+    "pumpe": {
+      "wort": "Pumpe",
+      "stufe": "6-7",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "",
+      "anmerkung": "",
+      "quelle": "Wortentscheidungen"
+    },
+    "pumpen": {
+      "wort": "Pumpen",
+      "stufe": "6-7",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "",
+      "anmerkung": "",
+      "quelle": "Wortentscheidungen"
+    },
+    "pupillen": {
+      "wort": "Pupillen",
+      "stufe": "4-5",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "",
+      "anmerkung": "",
+      "quelle": "Wortentscheidungen"
+    },
+    "raps": {
+      "wort": "Raps",
+      "stufe": "6-7",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "",
+      "anmerkung": "",
+      "quelle": "Wortentscheidungen"
+    },
+    "raubtiere": {
+      "wort": "Raubtiere",
+      "stufe": "4-5",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "Natur",
+      "anmerkung": "Nachtrag Zusatz-Piloten 28.10.2026",
+      "quelle": "Bekanntheitsliste_Entwurf"
+    },
+    "raumsonde / rover / orbiter": {
+      "wort": "Raumsonde / Rover / Orbiter",
+      "stufe": "immer",
+      "kurzerklaerung": "Raumfahrzeug ohne Menschen",
+      "ersatz": "Raumschiff ohne Menschen",
+      "bereich": "Erde",
+      "anmerkung": "",
+      "quelle": "Bekanntheitsliste_Entwurf"
+    },
+    "reflektieren": {
+      "wort": "reflektieren",
+      "stufe": "immer",
+      "kurzerklaerung": "zurückwerfen",
+      "ersatz": "zurückwerfen",
+      "bereich": "Erde",
+      "anmerkung": "",
+      "quelle": "Bekanntheitsliste_Entwurf"
+    },
+    "reflex": {
+      "wort": "Reflex",
+      "stufe": "immer",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "",
+      "anmerkung": "",
+      "quelle": "Wortentscheidungen"
+    },
+    "reflexion": {
+      "wort": "Reflexion",
+      "stufe": "immer",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "",
+      "anmerkung": "",
+      "quelle": "Wortentscheidungen"
+    },
+    "regel": {
+      "wort": "Regel",
+      "stufe": "nein",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "",
+      "anmerkung": "",
+      "quelle": "Bekanntheitsliste_Entwurf + Wortentscheidungen"
+    },
+    "reif": {
+      "wort": "reif",
+      "stufe": "2-3",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "",
+      "anmerkung": "",
+      "quelle": "Wortentscheidungen"
+    },
+    "reifekammern": {
+      "wort": "Reifekammern",
+      "stufe": "8-10",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "",
+      "anmerkung": "",
+      "quelle": "Wortentscheidungen"
+    },
+    "reifung": {
+      "wort": "Reifung",
+      "stufe": "8-10",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "",
+      "anmerkung": "",
+      "quelle": "Wortentscheidungen"
+    },
+    "reisepass": {
+      "wort": "Reisepass",
+      "stufe": "6-7",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "",
+      "anmerkung": "",
+      "quelle": "Wortentscheidungen"
+    },
+    "reize": {
+      "wort": "Reize",
+      "stufe": "immer",
+      "kurzerklaerung": "",
+      "ersatz": "Licht, Töne, Gerüche",
+      "bereich": "Körper",
+      "anmerkung": "",
+      "quelle": "Bekanntheitsliste_Entwurf"
+    },
+    "rem-schlaf": {
+      "wort": "REM-Schlaf",
+      "stufe": "immer",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "",
+      "anmerkung": "",
+      "quelle": "Bekanntheitsliste_Entwurf + Wortentscheidungen"
+    },
+    "renaturierung": {
+      "wort": "Renaturierung",
+      "stufe": "immer",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "",
+      "anmerkung": "",
+      "quelle": "Wortentscheidungen"
+    },
+    "reptilien": {
+      "wort": "Reptilien",
+      "stufe": "8-10",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "",
+      "anmerkung": "",
+      "quelle": "Wortentscheidungen"
+    },
+    "riesenplaneten": {
+      "wort": "Riesenplaneten",
+      "stufe": "6-7",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "",
+      "anmerkung": "",
+      "quelle": "Wortentscheidungen"
+    },
+    "risiko": {
+      "wort": "Risiko",
+      "stufe": "8-10",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "",
+      "anmerkung": "",
+      "quelle": "Wortentscheidungen"
+    },
+    "roh": {
+      "wort": "roh",
+      "stufe": "2-3",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "",
+      "anmerkung": "",
+      "quelle": "Bekanntheitsliste_Entwurf + Wortentscheidungen"
+    },
+    "rohstoffe": {
+      "wort": "Rohstoffe",
+      "stufe": "8-10",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "",
+      "anmerkung": "",
+      "quelle": "Wortentscheidungen"
+    },
+    "rollen": {
+      "wort": "Rollen",
+      "stufe": "6-7",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "",
+      "anmerkung": "",
+      "quelle": "Wortentscheidungen"
+    },
+    "räuspern": {
+      "wort": "Räuspern",
+      "stufe": "8-10",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "",
+      "anmerkung": "",
+      "quelle": "Wortentscheidungen"
+    },
+    "rösten": {
+      "wort": "Rösten",
+      "stufe": "6-7",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "",
+      "anmerkung": "",
+      "quelle": "Wortentscheidungen"
+    },
+    "rückenflosse": {
+      "wort": "Rückenflosse",
+      "stufe": "6-7",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "",
+      "anmerkung": "",
+      "quelle": "Wortentscheidungen"
+    },
+    "rückenmark": {
+      "wort": "Rückenmark",
+      "stufe": "immer",
+      "kurzerklaerung": "ein dicker Nervenstrang im Rücken",
+      "ersatz": "Leitung im Rücken",
+      "bereich": "Körper",
+      "anmerkung": "",
+      "quelle": "Bekanntheitsliste_Entwurf"
+    },
+    "rüssel": {
+      "wort": "Rüssel",
+      "stufe": "2-3",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "",
+      "anmerkung": "",
+      "quelle": "Wortentscheidungen"
+    },
+    "samen / kerne": {
+      "wort": "Samen / Kerne",
+      "stufe": "4-5",
+      "kurzerklaerung": "",
+      "ersatz": "Kerne",
+      "bereich": "Pflanzen",
+      "anmerkung": "2–3: „Kerne“",
+      "quelle": "Bekanntheitsliste_Entwurf"
+    },
+    "samenanlage": {
+      "wort": "Samenanlage",
+      "stufe": "immer",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "",
+      "anmerkung": "",
+      "quelle": "Wortentscheidungen"
+    },
+    "satellit": {
+      "wort": "Satellit",
+      "stufe": "8-10",
+      "kurzerklaerung": "ein Gerät, das um die Erde fliegt",
+      "ersatz": "Gerät im Weltall",
+      "bereich": "Erde",
+      "anmerkung": "",
+      "quelle": "Bekanntheitsliste_Entwurf"
+    },
+    "sauerstoff": {
+      "wort": "Sauerstoff",
+      "stufe": "4-5",
+      "kurzerklaerung": "ein Stoff in der Luft, den der Körper zum Leben braucht",
+      "ersatz": "Stoff aus der Luft",
+      "bereich": "Körper",
+      "anmerkung": "",
+      "quelle": "Bekanntheitsliste_Entwurf"
+    },
+    "schadstoffe": {
+      "wort": "Schadstoffe",
+      "stufe": "8-10",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "",
+      "anmerkung": "",
+      "quelle": "Wortentscheidungen"
+    },
+    "schallwelle": {
+      "wort": "Schallwelle",
+      "stufe": "8-10",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "",
+      "anmerkung": "",
+      "quelle": "Wortentscheidungen"
+    },
+    "schimpansen": {
+      "wort": "Schimpansen",
+      "stufe": "6-7",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "",
+      "anmerkung": "",
+      "quelle": "Wortentscheidungen"
+    },
+    "schlafbedarf": {
+      "wort": "Schlafbedarf",
+      "stufe": "8-10",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "",
+      "anmerkung": "",
+      "quelle": "Wortentscheidungen"
+    },
+    "schleimhaut": {
+      "wort": "Schleimhaut",
+      "stufe": "immer",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "",
+      "anmerkung": "",
+      "quelle": "Wortentscheidungen"
+    },
+    "schmelzen": {
+      "wort": "Schmelzen",
+      "stufe": "4-5",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "",
+      "anmerkung": "",
+      "quelle": "Wortentscheidungen"
+    },
+    "schwanzflosse": {
+      "wort": "Schwanzflosse",
+      "stufe": "6-7",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "",
+      "anmerkung": "",
+      "quelle": "Wortentscheidungen"
+    },
+    "schwerkraft": {
+      "wort": "Schwerkraft",
+      "stufe": "8-10",
+      "kurzerklaerung": "sie zieht alles nach unten",
+      "ersatz": "zieht nach unten",
+      "bereich": "Erde",
+      "anmerkung": "",
+      "quelle": "Bekanntheitsliste_Entwurf"
+    },
+    "schwindel": {
+      "wort": "Schwindel",
+      "stufe": "6-7",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "",
+      "anmerkung": "",
+      "quelle": "Wortentscheidungen"
+    },
+    "schädel": {
+      "wort": "Schädel",
+      "stufe": "6-7",
+      "kurzerklaerung": "der feste Knochen im Kopf",
+      "ersatz": "Knochen im Kopf",
+      "bereich": "Körper",
+      "anmerkung": "",
+      "quelle": "Bekanntheitsliste_Entwurf"
+    },
+    "sehne": {
+      "wort": "Sehne",
+      "stufe": "8-10",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "",
+      "anmerkung": "",
+      "quelle": "Bekanntheitsliste_Entwurf + Wortentscheidungen"
+    },
+    "sich anspannen": {
+      "wort": "sich anspannen",
+      "stufe": "4-5",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "",
+      "anmerkung": "",
+      "quelle": "Wortentscheidungen"
+    },
+    "sichtweisen": {
+      "wort": "Sichtweisen",
+      "stufe": "8-10",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "",
+      "anmerkung": "",
+      "quelle": "Wortentscheidungen"
+    },
+    "signal": {
+      "wort": "Signal",
+      "stufe": "6-7",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "",
+      "anmerkung": "",
+      "quelle": "Bekanntheitsliste_Entwurf + Wortentscheidungen"
+    },
+    "sinne": {
+      "wort": "Sinne",
+      "stufe": "6-7",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "",
+      "anmerkung": "",
+      "quelle": "Bekanntheitsliste_Entwurf + Wortentscheidungen"
+    },
+    "sinneszellen": {
+      "wort": "Sinneszellen",
+      "stufe": "immer",
+      "kurzerklaerung": "",
+      "ersatz": "weglassen",
+      "bereich": "Körper",
+      "anmerkung": "",
+      "quelle": "Bekanntheitsliste_Entwurf"
+    },
+    "sog": {
+      "wort": "sog",
+      "stufe": "8-10",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "",
+      "anmerkung": "",
+      "quelle": "Wortentscheidungen"
+    },
+    "sonnensystem / milchstraße": {
+      "wort": "Sonnensystem / Milchstraße",
+      "stufe": "4-5",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "Erde",
+      "anmerkung": "",
+      "quelle": "Bekanntheitsliste_Entwurf"
+    },
+    "spaltöffnungen": {
+      "wort": "Spaltöffnungen",
+      "stufe": "immer",
+      "kurzerklaerung": "winzige Öffnungen im Blatt",
+      "ersatz": "winzige Löcher",
+      "bereich": "Pflanzen",
+      "anmerkung": "",
+      "quelle": "Bekanntheitsliste_Entwurf"
+    },
+    "speiseröhre": {
+      "wort": "Speiseröhre",
+      "stufe": "8-10",
+      "kurzerklaerung": "der Schlauch vom Mund zum Magen",
+      "ersatz": "Schlauch zum Magen",
+      "bereich": "Körper",
+      "anmerkung": "Ab 4–5 nennen, bis 6–7 direkt erklären. Ab 8–10 ohne Erklärung.",
+      "quelle": "Bekanntheitsliste_Entwurf"
+    },
+    "spektroskopie": {
+      "wort": "Spektroskopie",
+      "stufe": "vermeiden",
+      "kurzerklaerung": "",
+      "ersatz": "weglassen",
+      "bereich": "Erde",
+      "anmerkung": "",
+      "quelle": "Bekanntheitsliste_Entwurf"
+    },
+    "spross": {
+      "wort": "Spross",
+      "stufe": "8-10",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "",
+      "anmerkung": "",
+      "quelle": "Wortentscheidungen"
+    },
+    "statische elektrizität": {
+      "wort": "statische Elektrizität",
+      "stufe": "immer",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "",
+      "anmerkung": "",
+      "quelle": "Wortentscheidungen"
+    },
+    "staubbeutel": {
+      "wort": "Staubbeutel",
+      "stufe": "4-5",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "",
+      "anmerkung": "",
+      "quelle": "Wortentscheidungen"
+    },
+    "staubteilchen": {
+      "wort": "Staubteilchen",
+      "stufe": "6-7",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "Natur",
+      "anmerkung": "Nachtrag Zusatz-Piloten 28.10.2026",
+      "quelle": "Bekanntheitsliste_Entwurf"
+    },
+    "stein (frucht)": {
+      "wort": "Stein (Frucht)",
+      "stufe": "4-5",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "",
+      "anmerkung": "",
+      "quelle": "Wortentscheidungen"
+    },
+    "steinfrüchte / kapseln / botanisch": {
+      "wort": "Steinfrüchte / Kapseln / botanisch",
+      "stufe": "immer",
+      "kurzerklaerung": "",
+      "ersatz": "Kirschen mit hartem Kern",
+      "bereich": "Pflanzen",
+      "anmerkung": "",
+      "quelle": "Bekanntheitsliste_Entwurf"
+    },
+    "stern": {
+      "wort": "Stern",
+      "stufe": "2-3",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "Erde",
+      "anmerkung": "",
+      "quelle": "Bekanntheitsliste_Entwurf"
+    },
+    "sternschnuppe": {
+      "wort": "Sternschnuppe",
+      "stufe": "2-3",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "",
+      "anmerkung": "",
+      "quelle": "Wortentscheidungen"
+    },
+    "stickstoff": {
+      "wort": "Stickstoff",
+      "stufe": "6-7",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "Natur",
+      "anmerkung": "Nachtrag Zusatz-Piloten 28.10.2026 (Stufe geschätzt)",
+      "quelle": "Bekanntheitsliste_Entwurf"
+    },
+    "stiel": {
+      "wort": "Stiel",
+      "stufe": "6-7",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "",
+      "anmerkung": "",
+      "quelle": "Bekanntheitsliste_Entwurf + Wortentscheidungen"
+    },
+    "stoffe": {
+      "wort": "Stoffe",
+      "stufe": "2-3",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "",
+      "anmerkung": "",
+      "quelle": "Wortentscheidungen"
+    },
+    "strahlung": {
+      "wort": "Strahlung",
+      "stufe": "6-7",
+      "kurzerklaerung": "",
+      "ersatz": "Sonnenstrahlen",
+      "bereich": "Erde",
+      "anmerkung": "",
+      "quelle": "Bekanntheitsliste_Entwurf"
+    },
+    "streuen": {
+      "wort": "Streuen",
+      "stufe": "immer",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "",
+      "anmerkung": "",
+      "quelle": "Wortentscheidungen"
+    },
+    "streuen (licht)": {
+      "wort": "streuen (Licht)",
+      "stufe": "immer",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "",
+      "anmerkung": "",
+      "quelle": "Wortentscheidungen"
+    },
+    "stängel": {
+      "wort": "Stängel",
+      "stufe": "6-7",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "",
+      "anmerkung": "",
+      "quelle": "Bekanntheitsliste_Entwurf + Wortentscheidungen"
+    },
+    "stärke": {
+      "wort": "Stärke",
+      "stufe": "immer",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "",
+      "anmerkung": "",
+      "quelle": "Bekanntheitsliste_Entwurf + Wortentscheidungen"
+    },
+    "sympathikus / parasympathikus": {
+      "wort": "Sympathikus / Parasympathikus",
+      "stufe": "immer",
+      "kurzerklaerung": "",
+      "ersatz": "antreibender / beruhigender Teil der Nerven",
+      "bereich": "Körper",
+      "anmerkung": "",
+      "quelle": "Bekanntheitsliste_Entwurf"
+    },
+    "säuren": {
+      "wort": "Säuren",
+      "stufe": "8-10",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "",
+      "anmerkung": "",
+      "quelle": "Wortentscheidungen"
+    },
+    "tasten": {
+      "wort": "Tasten",
+      "stufe": "4-5",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "",
+      "anmerkung": "",
+      "quelle": "Bekanntheitsliste_Entwurf + Wortentscheidungen"
+    },
+    "taupunkt": {
+      "wort": "Taupunkt",
+      "stufe": "vermeiden",
+      "kurzerklaerung": "",
+      "ersatz": "weglassen",
+      "bereich": "Erde",
+      "anmerkung": "",
+      "quelle": "Bekanntheitsliste_Entwurf"
+    },
+    "teilchen": {
+      "wort": "Teilchen",
+      "stufe": "6-7",
+      "kurzerklaerung": "winzige Bausteine",
+      "ersatz": "winzige Bausteine",
+      "bereich": "Erde",
+      "anmerkung": "Teilchenmodell ab 8–10",
+      "quelle": "Bekanntheitsliste_Entwurf"
+    },
+    "teleskop": {
+      "wort": "Teleskop",
+      "stufe": "6-7",
+      "kurzerklaerung": "ein großes Fernrohr",
+      "ersatz": "Fernrohr",
+      "bereich": "Erde",
+      "anmerkung": "",
+      "quelle": "Bekanntheitsliste_Entwurf"
+    },
+    "temperatur / thermometer": {
+      "wort": "Temperatur / Thermometer",
+      "stufe": "6-7",
+      "kurzerklaerung": "",
+      "ersatz": "wie warm oder kalt etwas ist",
+      "bereich": "Erde",
+      "anmerkung": "Thermometer ab 4–5",
+      "quelle": "Bekanntheitsliste_Entwurf"
+    },
+    "trennschicht": {
+      "wort": "Trennschicht",
+      "stufe": "immer",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "",
+      "anmerkung": "",
+      "quelle": "Wortentscheidungen"
+    },
+    "trinkwasser": {
+      "wort": "Trinkwasser",
+      "stufe": "4-5",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "",
+      "anmerkung": "",
+      "quelle": "Wortentscheidungen"
+    },
+    "tränendrüsen": {
+      "wort": "Tränendrüsen",
+      "stufe": "immer",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "",
+      "anmerkung": "",
+      "quelle": "Wortentscheidungen"
+    },
+    "tränenflüssigkeit": {
+      "wort": "Tränenflüssigkeit",
+      "stufe": "6-7",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "",
+      "anmerkung": "",
+      "quelle": "Wortentscheidungen"
+    },
+    "tröpfchen": {
+      "wort": "Tröpfchen",
+      "stufe": "6-7",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "Natur",
+      "anmerkung": "Nachtrag Zusatz-Piloten 28.10.2026",
+      "quelle": "Bekanntheitsliste_Entwurf"
+    },
+    "umlaufbahn": {
+      "wort": "Umlaufbahn",
+      "stufe": "8-10",
+      "kurzerklaerung": "der Weg um die Sonne",
+      "ersatz": "Bahn",
+      "bereich": "Erde",
+      "anmerkung": "",
+      "quelle": "Bekanntheitsliste_Entwurf"
+    },
+    "umweltverschmutzung": {
+      "wort": "Umweltverschmutzung",
+      "stufe": "6-7",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "Natur",
+      "anmerkung": "Nachtrag Zusatz-Piloten 28.10.2026 (Stufe geschätzt)",
+      "quelle": "Bekanntheitsliste_Entwurf"
+    },
+    "unbeteiligt": {
+      "wort": "unbeteiligt",
+      "stufe": "6-7",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "",
+      "anmerkung": "",
+      "quelle": "Wortentscheidungen"
+    },
+    "ungesellig": {
+      "wort": "ungesellig",
+      "stufe": "8-10",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "",
+      "anmerkung": "",
+      "quelle": "Wortentscheidungen"
+    },
+    "urzeit": {
+      "wort": "Urzeit",
+      "stufe": "6-7",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "",
+      "anmerkung": "",
+      "quelle": "Wortentscheidungen"
+    },
+    "ventil": {
+      "wort": "Ventil",
+      "stufe": "6-7",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "",
+      "anmerkung": "",
+      "quelle": "Bekanntheitsliste_Entwurf + Wortentscheidungen"
+    },
+    "verbreitung": {
+      "wort": "Verbreitung",
+      "stufe": "6-7",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "",
+      "anmerkung": "",
+      "quelle": "Wortentscheidungen"
+    },
+    "verdampfen": {
+      "wort": "verdampfen",
+      "stufe": "4-5",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "",
+      "anmerkung": "",
+      "quelle": "Wortentscheidungen"
+    },
+    "verdauung": {
+      "wort": "Verdauung",
+      "stufe": "6-7",
+      "kurzerklaerung": "der Weg des Essens durch den Körper",
+      "ersatz": "Weg des Essens im Bauch",
+      "bereich": "Körper",
+      "anmerkung": "",
+      "quelle": "Bekanntheitsliste_Entwurf"
+    },
+    "verdunsten": {
+      "wort": "verdunsten",
+      "stufe": "6-7",
+      "kurzerklaerung": "Wasser steigt als Dampf auf",
+      "ersatz": "als Dampf aufsteigen",
+      "bereich": "Erde",
+      "anmerkung": "",
+      "quelle": "Bekanntheitsliste_Entwurf"
+    },
+    "vermeintlich": {
+      "wort": "vermeintlich",
+      "stufe": "8-10",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "",
+      "anmerkung": "",
+      "quelle": "Wortentscheidungen"
+    },
+    "verschmelzen": {
+      "wort": "verschmelzen",
+      "stufe": "6-7",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "Natur",
+      "anmerkung": "Nachtrag Zusatz-Piloten 28.10.2026",
+      "quelle": "Bekanntheitsliste_Entwurf"
+    },
+    "versickern": {
+      "wort": "versickern",
+      "stufe": "6-7",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "",
+      "anmerkung": "",
+      "quelle": "Wortentscheidungen"
+    },
+    "verzeihen": {
+      "wort": "verzeihen",
+      "stufe": "4-5",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "",
+      "anmerkung": "",
+      "quelle": "Wortentscheidungen"
+    },
+    "vitamine": {
+      "wort": "Vitamine",
+      "stufe": "6-7",
+      "kurzerklaerung": "Stoffe, die den Körper gesund halten",
+      "ersatz": "Stoffe, die gesund halten",
+      "bereich": "Körper",
+      "anmerkung": "",
+      "quelle": "Bekanntheitsliste_Entwurf"
+    },
+    "vollmond": {
+      "wort": "Vollmond",
+      "stufe": "4-5",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "",
+      "anmerkung": "",
+      "quelle": "Bekanntheitsliste_Entwurf + Wortentscheidungen"
+    },
+    "voraussetzungen": {
+      "wort": "Voraussetzungen",
+      "stufe": "8-10",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "",
+      "anmerkung": "",
+      "quelle": "Wortentscheidungen"
+    },
+    "vorhof": {
+      "wort": "Vorhof",
+      "stufe": "immer",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "",
+      "anmerkung": "",
+      "quelle": "Bekanntheitsliste_Entwurf + Wortentscheidungen"
+    },
+    "waagerecht": {
+      "wort": "waagerecht",
+      "stufe": "6-7",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "",
+      "anmerkung": "",
+      "quelle": "Wortentscheidungen"
+    },
+    "wachstumsfugen": {
+      "wort": "Wachstumsfugen",
+      "stufe": "immer",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "",
+      "anmerkung": "",
+      "quelle": "Wortentscheidungen"
+    },
+    "wasserabgeber": {
+      "wort": "Wasserabgeber",
+      "stufe": "vermeiden",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "",
+      "anmerkung": "",
+      "quelle": "Wortentscheidungen"
+    },
+    "wasserdampf": {
+      "wort": "Wasserdampf",
+      "stufe": "6-7",
+      "kurzerklaerung": "Wasser als unsichtbares Gas",
+      "ersatz": "unsichtbarer Dampf",
+      "bereich": "Erde",
+      "anmerkung": "",
+      "quelle": "Bekanntheitsliste_Entwurf"
+    },
+    "wasserkreislauf": {
+      "wort": "Wasserkreislauf",
+      "stufe": "6-7",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "Natur",
+      "anmerkung": "Nachtrag Zusatz-Piloten 28.10.2026",
+      "quelle": "Bekanntheitsliste_Entwurf"
+    },
+    "wasserstoff / helium": {
+      "wort": "Wasserstoff / Helium",
+      "stufe": "8-10",
+      "kurzerklaerung": "Gase",
+      "ersatz": "Gase",
+      "bereich": "Erde",
+      "anmerkung": "",
+      "quelle": "Bekanntheitsliste_Entwurf"
+    },
+    "wasserwerk": {
+      "wort": "Wasserwerk",
+      "stufe": "6-7",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "",
+      "anmerkung": "",
+      "quelle": "Wortentscheidungen"
+    },
+    "welt": {
+      "wort": "Welt",
+      "stufe": "nein",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "",
+      "anmerkung": "",
+      "quelle": "Wortentscheidungen"
+    },
+    "weltall": {
+      "wort": "Weltall",
+      "stufe": "2-3",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "",
+      "anmerkung": "",
+      "quelle": "Wortentscheidungen"
+    },
+    "weltraumteleskope": {
+      "wort": "Weltraumteleskope",
+      "stufe": "8-10",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "",
+      "anmerkung": "",
+      "quelle": "Wortentscheidungen"
+    },
+    "wettervorhersage": {
+      "wort": "Wettervorhersage",
+      "stufe": "immer",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "",
+      "anmerkung": "",
+      "quelle": "Wortentscheidungen"
+    },
+    "wiedergutmachen / wiedergutmachung": {
+      "wort": "Wiedergutmachen / Wiedergutmachung",
+      "stufe": "8-10",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "",
+      "anmerkung": "",
+      "quelle": "Wortentscheidungen"
+    },
+    "wind": {
+      "wort": "Wind",
+      "stufe": "nein",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "",
+      "anmerkung": "",
+      "quelle": "Bekanntheitsliste_Entwurf + Wortentscheidungen"
+    },
+    "wurzel": {
+      "wort": "Wurzel",
+      "stufe": "nein",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "",
+      "anmerkung": "",
+      "quelle": "Bekanntheitsliste_Entwurf + Wortentscheidungen"
+    },
+    "wurzelhaare": {
+      "wort": "Wurzelhaare",
+      "stufe": "6-7",
+      "kurzerklaerung": "feine Haare an den Wurzeln",
+      "ersatz": "feine Haare an den Wurzeln",
+      "bereich": "Pflanzen",
+      "anmerkung": "",
+      "quelle": "Bekanntheitsliste_Entwurf"
+    },
+    "wärme": {
+      "wort": "Wärme",
+      "stufe": "4-5",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "",
+      "anmerkung": "",
+      "quelle": "Wortentscheidungen"
+    },
+    "wärmestrahlung": {
+      "wort": "Wärmestrahlung",
+      "stufe": "immer",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "",
+      "anmerkung": "",
+      "quelle": "Wortentscheidungen"
+    },
+    "wärmeübertragung": {
+      "wort": "Wärmeübertragung",
+      "stufe": "immer",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "",
+      "anmerkung": "",
+      "quelle": "Wortentscheidungen"
+    },
+    "wörterbuch": {
+      "wort": "Wörterbuch",
+      "stufe": "6-7",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "",
+      "anmerkung": "",
+      "quelle": "Wortentscheidungen"
+    },
+    "zahnschmelz": {
+      "wort": "Zahnschmelz",
+      "stufe": "immer",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "",
+      "anmerkung": "",
+      "quelle": "Wortentscheidungen"
+    },
+    "zellatmung": {
+      "wort": "Zellatmung",
+      "stufe": "immer",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "",
+      "anmerkung": "",
+      "quelle": "Wortentscheidungen"
+    },
+    "zellen": {
+      "wort": "Zellen",
+      "stufe": "8-10",
+      "kurzerklaerung": "winzige Bausteine, aus denen der Körper besteht",
+      "ersatz": "Bausteine",
+      "bereich": "Körper",
+      "anmerkung": "",
+      "quelle": "Bekanntheitsliste_Entwurf"
+    },
+    "zersetzen": {
+      "wort": "zersetzen",
+      "stufe": "4-5",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "Natur",
+      "anmerkung": "Nachtrag Zusatz-Piloten 28.10.2026",
+      "quelle": "Bekanntheitsliste_Entwurf"
+    },
+    "zuckermelone": {
+      "wort": "Zuckermelone",
+      "stufe": "2-3",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "",
+      "anmerkung": "",
+      "quelle": "Wortentscheidungen"
+    },
+    "zusammenstoßen": {
+      "wort": "zusammenstoßen",
+      "stufe": "4-5",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "Natur",
+      "anmerkung": "Nachtrag Zusatz-Piloten 28.10.2026",
+      "quelle": "Bekanntheitsliste_Entwurf"
+    },
+    "zustimmung": {
+      "wort": "Zustimmung",
+      "stufe": "6-7",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "",
+      "anmerkung": "",
+      "quelle": "Wortentscheidungen"
+    },
+    "zwergplanet / exoplanet": {
+      "wort": "Zwergplanet / Exoplanet",
+      "stufe": "immer",
+      "kurzerklaerung": "kleiner Verwandter der Planeten / Planet bei einem anderen Stern",
+      "ersatz": "kleiner Verwandter der Planeten / Planet bei einem anderen Stern",
+      "bereich": "Erde",
+      "anmerkung": "",
+      "quelle": "Bekanntheitsliste_Entwurf"
+    },
+    "äquator": {
+      "wort": "Äquator",
+      "stufe": "8-10",
+      "kurzerklaerung": "die Mitte der Erde",
+      "ersatz": "Mitte der Erde",
+      "bereich": "Erde",
+      "anmerkung": "",
+      "quelle": "Bekanntheitsliste_Entwurf"
+    },
+    "ökosystem": {
+      "wort": "Ökosystem",
+      "stufe": "immer",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "",
+      "anmerkung": "",
+      "quelle": "Wortentscheidungen"
+    },
+    "überschwemmungen": {
+      "wort": "Überschwemmungen",
+      "stufe": "6-7",
+      "kurzerklaerung": "",
+      "ersatz": "",
+      "bereich": "Natur",
+      "anmerkung": "Nachtrag Zusatz-Piloten 28.10.2026",
+      "quelle": "Bekanntheitsliste_Entwurf"
+    }
+  }
+}
