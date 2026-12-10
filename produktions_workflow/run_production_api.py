@@ -71,10 +71,10 @@ SKILL_PATHS = {
 
 DEFAULT_MODELS = {
     "skill2": "gemini-flash-latest",
-    "skill3": "gemini-2.5-pro",
-    "fachwort_pruefer": "gemini-pro-latest",
-    "skill4": "gemini-pro-latest",
-    "skill5": "gemini-pro-latest",
+    "skill3": "gemini-flash-latest",
+    "fachwort_pruefer": "gemini-flash-latest",
+    "skill4": "gemini-flash-latest",
+    "skill5": "gemini-flash-latest",
 }
 
 CACHED_CONTENTS: Dict[str, Optional[str]] = {}
@@ -1170,12 +1170,12 @@ def main() -> None:
     parser.add_argument("--batch", action="store_true", help="Gemini Batch API verwenden (50 %% günstiger, wellenweise)")
     parser.add_argument("--batch-poll", type=int, default=15, help="Batch-Polling-Intervall in Sekunden (Standard: 15)")
     parser.add_argument("--resume", action="store_true", help="Bereits in <run-name>.json fertige Fragen überspringen")
-    parser.add_argument("--all-flash", action="store_true", help="Alle 4 Skills auf gemini-flash-latest laufen lassen")
+    parser.add_argument("--all-flash", action="store_true", help="Alle Skills auf gemini-flash-latest laufen lassen (bereits Standard)")
     parser.add_argument("--model-skill2", default="", help="Modell für Skill 2 (Standard: gemini-flash-latest)")
-    parser.add_argument("--model-skill3", default="", help="Modell für Skill 3 (Standard: gemini-pro-latest)")
-    parser.add_argument("--model-fachwort", default="", help="Modell für Fachwort-Prüfer (Standard: gemini-pro-latest)")
-    parser.add_argument("--model-skill4", default="", help="Modell für Skill 4 (Standard: gemini-pro-latest)")
-    parser.add_argument("--model-skill5", default="", help="Modell für Skill 5 (Standard: gemini-pro-latest)")
+    parser.add_argument("--model-skill3", default="", help="Modell für Skill 3 (Standard: gemini-flash-latest)")
+    parser.add_argument("--model-fachwort", default="", help="Modell für Fachwort-Prüfer (Standard: gemini-flash-latest)")
+    parser.add_argument("--model-skill4", default="", help="Modell für Skill 4 (Standard: gemini-flash-latest)")
+    parser.add_argument("--model-skill5", default="", help="Modell für Skill 5 (Standard: gemini-flash-latest)")
     parser.add_argument("--thinking-authors", default="low", choices=["minimal", "low", "medium", "high"], help="Thinking-Level für Autoren Skill 2 & 4 (Standard: low)")
     parser.add_argument("--thinking-reviewers", default="medium", choices=["minimal", "low", "medium", "high"], help="Thinking-Level für Prüfer Skill 3, Fachwort-Prüfer & 5 (Standard: medium)")
     parser.add_argument("--thinking-level", default="", choices=["", "minimal", "low", "medium", "high"], help="Optional: überschreibt Thinking-Level für alle Skills")
